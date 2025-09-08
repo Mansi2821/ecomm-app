@@ -1,0 +1,71 @@
+🛒 E-Commerce Web Application
+
+This is a full-stack e-commerce web application built with React, Tailwind CSS, and a Node.js/Express backend. Users can browse products, filter items, add them to a cart, and manage orders. The app is responsive and optimized for both desktop and mobile devices.
+
+
+🚀 Features
+User Features
+
+Browse products with images, names, categories, and prices.
+
+Search and filter products by name, category, and price range.
+
+Add items to the cart and remove items easily.
+
+View cart details including total price and item count.
+
+Mobile-responsive design.
+
+Admin / Staff Features (Optional)
+
+Manage products and categories.
+
+View orders and cart information.
+
+
+🛠️ Tech Stack
+
+Frontend: React, Tailwind CSS, React Icons
+
+Backend: Node.js, Express
+
+API Handling: Axios / Custom API
+
+State Management: React Hooks (useState, useEffect)
+
+Routing: React Router (if applicable)
+
+
+⚡ Getting Started
+Prerequisites
+
+Node.js v18+
+
+npm or yarn
+
+Backend server running API endpoints (optional)
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/yourusername/ecommerce-app.git
+
+
+Navigate into the project folder:
+
+cd ecommerce-app
+
+
+Install dependencies:
+
+npm install
+
+
+Start the development server:
+
+npm start
+
+
+Open http://localhost:3000
+ in your browser.
